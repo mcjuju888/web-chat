@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Environment files — never commit these
+.env
+.env.local
+.env.*.local
+
+# Next.js build output
+admin/.next/
+admin/out/
+
+# Widget build output (chatbot.js is copied to admin/public/ and committed there)
+widget/dist/
+
+# Vercel
+.vercel
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test files
+admin/public/test.html
+
+# Supabase temp
+supabase/.temp/
+
+# Claude Code internal
+.claude/
+
+# Editor
+.vscode/
+*.suo
+*.user
